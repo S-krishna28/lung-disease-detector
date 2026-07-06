@@ -139,6 +139,7 @@ tf_keras==2.20.1
 threadpoolctl==3.6.0
 tinycss2==1.5.1
 tokenizers==0.22.2
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.10.0+cpu
 tornado==6.5.4
 tqdm==4.67.3
